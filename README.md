@@ -29,11 +29,4 @@
   <a href="https://github.com/divyarapelli/Explainable-AI-Breast-Cancer-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=4&amp;r=Explainable-AI-Breast-Cancer-Detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=4&amp;r=Explainable-AI-Breast-Cancer-Detection&amp;mode=light" alt="Explainable-AI-Breast-Cancer-Detection" width="49%"></picture></a>
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=divyarapelli&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=divyarapelli&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
-
-<p>
-  <a href="https://github.com/divyarapelli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=divyarapelli&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=divyarapelli&amp;skin=blueprint-cad&amp;mode=light" alt="divyarapelli's contribution space shooter" width="100%"></picture></a>
-</p>
 
