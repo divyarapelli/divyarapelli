@@ -29,4 +29,13 @@
   <a href="https://github.com/divyarapelli/Explainable-AI-Breast-Cancer-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=4&amp;r=Explainable-AI-Breast-Cancer-Detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=4&amp;r=Explainable-AI-Breast-Cancer-Detection&amp;mode=light" alt="Explainable-AI-Breast-Cancer-Detection" width="49%"></picture></a>
 </p>
 
+<br>
+
+### Technical Focus
+* **AI & Data Science:** Python, Deep Learning, LLMs, RAG, Explainable AI, Jupyter Notebook
+* **Full-Stack & Core:** Java, JavaScript, TypeScript, HTML, SQL
+* **Research:** Published conference paper on Multimodal & Multiview Deep Learning for Explainable Breast Cancer Detection
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/divya-rapelli-841b50316) · [LeetCode](https://leetcode.com/u/divyarapelli/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/divyarapez2pn) · [Email](mailto:divyarapelli2005@gmail.com)
 
