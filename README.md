@@ -1,6 +1,9 @@
 <p>
   <a href="https://github.com/divyarapelli">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=divyarapelli&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176061443%3Fu%3Db7b03bc321a3e3865d871d29d3e5bec000c9f789%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=divyarapelli&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176061443%3Fu%3Db7b03bc321a3e3865d871d29d3e5bec000c9f789%26v%3D4&amp;mode=light" alt="divyarapelli — Architectural Blueprint CAD" width="100%"></picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=divyarapelli&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176061443%3Fu%3Db7b03bc321a3e3865d871d29d3e5bec000c9f789%26v%3D4&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-hero?username=divyarapelli&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176061443%3Fu%3Db7b03bc321a3e3865d871d29d3e5bec000c9f789%26v%3D4&amp;mode=light" alt="divyarapelli — Architectural Blueprint CAD" width="100%">
+    </picture>
   </a>
 </p>
 
@@ -11,7 +14,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=divyarapelli&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=divyarapelli&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=divyarapelli&amp;skin=blueprint-cad&amp;n=1&amp;c=5&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=divyarapelli&amp;skin=blueprint-cad&amp;n=1&amp;c=5&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
 </p>
 
 <p>
@@ -20,6 +23,10 @@
 
 <p>
   <a href="https://github.com/divyarapelli/pdf-to-explain-ai-tutor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=2&amp;r=pdf-to-explain-ai-tutor&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=2&amp;r=pdf-to-explain-ai-tutor&amp;mode=light" alt="pdf-to-explain-ai-tutor" width="49%"></picture></a>&nbsp;<a href="https://github.com/divyarapelli/CampusEventHub-Team-3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=3&amp;r=CampusEventHub-Team-3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=3&amp;r=CampusEventHub-Team-3&amp;mode=light" alt="CampusEventHub-Team-3" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/divyarapelli/Explainable-AI-Breast-Cancer-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=4&amp;r=Explainable-AI-Breast-Cancer-Detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=divyarapelli&amp;skin=blueprint-cad&amp;i=4&amp;r=Explainable-AI-Breast-Cancer-Detection&amp;mode=light" alt="Explainable-AI-Breast-Cancer-Detection" width="49%"></picture></a>
 </p>
 
 <p>
